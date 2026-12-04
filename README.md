@@ -1,6 +1,6 @@
 # API de la Tienda (FastAPI)
 
-Guía 2 – APIs con FastAPI · SENA ADSO · Evidencia GA2-AA3-EV04
+Guía 2 – APIs con FastAPI · ADSO · Evidencia GA2-AA3-EV04
 
 API REST de una tienda con **productos** y **categorías**. Implementa el CRUD completo
 (crear, leer, actualizar, eliminar) con modelos Pydantic y routers separados por recurso (`APIRouter`).
